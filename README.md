@@ -31,15 +31,14 @@
 ### Developer Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Saipavanthendra&show_icons=true&theme=tokyonight" />
-
 <img src="https://streak-stats.demolab.com?user=Saipavanthendra&theme=tokyonight" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saipavanthendra&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Saipavanthendra&theme=tokyo-night" />
 
 </div>
 
