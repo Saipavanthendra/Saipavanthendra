@@ -16,20 +16,28 @@
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-<img src="https://skillicons.dev/icons?i=java,js,python" />
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,react" />
-
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-
-### Databases
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-
-### Developer Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<table>
+  <tr>
+    <td><b>Programming Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,js,python" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb" /></td>
+  </tr>
+  <tr>
+    <td><b>Developer Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /></td>
+  </tr>
+</table>
 
 
 ## 📊 GitHub Statistics
